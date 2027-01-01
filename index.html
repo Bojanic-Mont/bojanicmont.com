@@ -1,0 +1,298 @@
+```html
+<!DOCTYPE html>
+<html lang="sr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bojanić Mont | ALU i PVC stolarija Aranđelovac</title>
+    <meta name="description" content="Bojanić Mont Aranđelovac — povezujemo vas sa renomiranim brendovima ALU i PVC stolarije. Prozori, vrata, roletne i komarnici po meri, od ponude do ugradnje.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            green: '#1b4332',
+                            'green-dark': '#143326',
+                            'green-light': '#2d6a4f',
+                            terra: '#b85d3b',
+                            'terra-hover': '#9e4c2e',
+                            cream: '#f8f9f5',
+                            charcoal: '#222222',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-cream text-brand-charcoal font-sans antialiased selection:bg-brand-green selection:text-white">
+
+    <!-- Sticky Navigacija -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo i naziv -->
+                <a href="#pocetna" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-brand-green text-white flex items-center justify-center shadow-sm group-hover:bg-brand-green-light transition-colors">
+                        <!-- Minimalistička SVG ikona prozora -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                            <line x1="12" y1="3" x2="12" y2="21"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-green leading-none">BOJANIĆ MONT</span>
+                        <span class="text-xs font-medium text-stone-500 mt-1">ALU i PVC stolarija</span>
+                    </div>
+                </a>
+
+                <!-- Desktop linkovi -->
+                <nav class="hidden md:flex items-center space-x-7">
+                    <a href="#pocetna" class="text-sm font-medium text-stone-700 hover:text-brand-green transition-colors">Početna</a>
+                    <a href="#ponuda" class="text-sm font-medium text-stone-700 hover:text-brand-green transition-colors">Ponuda</a>
+                    <a href="#kako-radimo" class="text-sm font-medium text-stone-700 hover:text-brand-green transition-colors">Kako radimo</a>
+                    <a href="#galerija" class="text-sm font-medium text-stone-700 hover:text-brand-green transition-colors">Galerija</a>
+                    <a href="#kontakt" class="text-sm font-medium text-stone-700 hover:text-brand-green transition-colors">Kontakt</a>
+                    <a href="#kontakt" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-brand-terra hover:bg-brand-terra-hover text-white text-sm font-semibold shadow-sm transition-all">
+                        Pošalji upit
+                    </a>
+                </nav>
+
+                <!-- Mobilno dugme (Hamburger) -->
+                <button id="mobile-menu-btn" type="button" aria-label="Otvori meni" class="md:hidden p-2.5 rounded-xl text-brand-green hover:bg-stone-100 focus:outline-none">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobilni meni -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#pocetna" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-800 hover:bg-brand-cream hover:text-brand-green">Početna</a>
+            <a href="#ponuda" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-800 hover:bg-brand-cream hover:text-brand-green">Ponuda</a>
+            <a href="#kako-radimo" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-800 hover:bg-brand-cream hover:text-brand-green">Kako radimo</a>
+            <a href="#galerija" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-800 hover:bg-brand-cream hover:text-brand-green">Galerija</a>
+            <a href="#kontakt" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-800 hover:bg-brand-cream hover:text-brand-green">Kontakt</a>
+            <div class="pt-2">
+                <a href="#kontakt" class="mobile-link flex items-center justify-center w-full px-5 py-3.5 rounded-xl bg-brand-terra hover:bg-brand-terra-hover text-white text-base font-semibold shadow-sm">
+                    Pošalji upit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Sekcija -->
+    <section id="pocetna" class="relative bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-cream border border-stone-200 text-brand-green text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-terra"></span>
+                        Aranđelovac i okolina
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-green tracking-tight leading-[1.12]">
+                        Kompletna ALU i PVC stolarija za vaš dom
+                    </h1>
+                    <p class="text-lg sm:text-xl text-stone-600 leading-relaxed max-w-2xl">
+                        Povezujemo vas sa renomiranim brendovima — od izbora i ponude do profesionalne ugradnje.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#kontakt" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-brand-terra hover:bg-brand-terra-hover text-white font-semibold text-base shadow-md transition-all">
+                            Zatražite ponudu
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </a>
+                        <a href="tel:+381693223353" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-brand-cream hover:bg-stone-200 text-brand-green border border-stone-300 font-semibold text-base transition-all">
+                            <svg class="w-5 h-5 mr-2 text-brand-terra" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            Pozovite nas
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Vizuelna Kartica -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden shadow-xl border border-stone-200 bg-brand-green">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Moderna kuća sa ALU i PVC stolarijom" 
+                            class="w-full h-[360px] sm:h-[420px] object-cover opacity-95"
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x600/1b4332/f8f9f5?text=Bojanic+Mont+Stolarija';"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-green/90 via-brand-green/20 to-transparent flex items-end p-6 sm:p-8">
+                            <div class="text-white">
+                                <p class="text-xs uppercase tracking-widest text-amber-200 font-semibold mb-1">Sve na jednom mestu</p>
+                                <p class="text-lg font-bold">Prozori • Vrata • Roletne • Komarnici</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar / Ključni brendovi -->
+    <section class="bg-brand-green text-white border-y border-brand-green-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 font-semibold text-sm sm:text-base">
+                    <svg class="w-5 h-5 text-brand-terra shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>REHAU profili</span>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 font-semibold text-sm sm:text-base">
+                    <svg class="w-5 h-5 text-brand-terra shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>ROTO okovi</span>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 font-semibold text-sm sm:text-base">
+                    <svg class="w-5 h-5 text-brand-terra shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>Renomirani brendovi</span>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 font-semibold text-sm sm:text-base">
+                    <svg class="w-5 h-5 text-brand-terra shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <span>Aranđelovac i okolina</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ponuda Sekcija (4 kartice) -->
+    <section id="ponuda" class="py-20 bg-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-terra font-semibold text-sm uppercase tracking-wider">Naša ponuda</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-green mt-2">Stolarija prilagođena vašem prostoru</h2>
+                <p class="text-stone-600 mt-4">Izaberite pouzdana rešenja koja pružaju komfor, sigurnost i dugotrajnost.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Kartica 1: PVC i ALU prozori -->
+                <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                <line x1="12" y1="3" x2="12" y2="21"></line>
+                                <line x1="3" y1="12" x2="21" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-green mb-3">PVC i ALU prozori</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Toplotna i zvučna izolacija, dugotrajnost i izrada po meri od proverenih profila vodećih brendova.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kartica 2: Ulazna i sobna vrata -->
+                <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3h14a1 1 0 011 1v17H4V4a1 1 0 011-1z"></path>
+                                <circle cx="15.5" cy="12" r="1" fill="currentColor"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-green mb-3">Ulazna i sobna vrata</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Sigurnosna rešenja, moderni paneli i pouzdani okovi koji obezbeđuju stabilnost i estetiku doma.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kartica 3: Roletne -->
+                <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="3" y1="13" x2="21" y2="13"></line>
+                                <line x1="3" y1="17" x2="21" y2="17"></line>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-green mb-3">Roletne</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Zaštita od sunca, vetra i buke uz pouzdane mehanizme i laku svakodnevnu upotrebu.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kartica 4: Komarnici -->
+                <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                <path d="M4 9h16M4 15h16M9 4v16M15 4v16" stroke-width="1.5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-green mb-3">Komarnici</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Integrisani, rolo i fiksni komarnici po meri za miran boravak u vašem domu bez insekata.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kako radimo Sekcija (3 koraka) -->
+    <section id="kako-radimo" class="py-20 bg-white border-y border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-terra font-semibold text-sm uppercase tracking-wider">Jednostavan proces</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-green mt-2">Kako radimo</h2>
+                <p class="text-stone-600 mt-4">Od prvog kontakta do završene ugradnje, mi koordiniramo ceo proces za vas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Korak 1 -->
+                <div class="relative bg-brand-cream rounded-2xl p-8 border border-stone-200">
+                    <div class="w-12 h-12 rounded-full bg-brand-green text-white font-bold text-xl flex items-center justify-center mb-6 shadow-sm">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-green mb-3">Pošaljite dimenzije</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Javite nam se u poruci, mejlu ili pozivom sa okvirnim dimenzijama otvora i željama za vaš objekat.
+                    </p>
+                </div>
+
+                <!-- Korak 2 -->
+                <div class="relative bg-brand-cream rounded-2xl p-8 border border-stone-200">
+                    <div class="w-12 h-12 rounded-full bg-brand-green text-white font-bold text-xl flex items-center justify-center mb-6 shadow-sm">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-green mb-3">Predlog i savetovanje</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Biramo najbolja rešenja renomiranih brendova u skladu sa vašim potrebama i budžetom.
+                    </p>
+                </div>
+
+                <!-- Korak 3 --
